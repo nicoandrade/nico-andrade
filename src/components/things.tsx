@@ -21,10 +21,16 @@ export function Things() {
                         title="Tailwind CSS"
                     />
                     <ThingCard
-                        color="#1B1913"
-                        href="https://cursor.com/"
-                        icon="/images/things/cursor.svg"
-                        title="Cursor"
+                        color="#0066B8"
+                        href="https://code.visualstudio.com/"
+                        icon="/images/things/vscode.svg"
+                        title="VS Code"
+                    />
+                    <ThingCard
+                        color="#000000"
+                        href="https://t3.codes/"
+                        icon="/images/things/t3-code.svg"
+                        title="T3 Code"
                     />
                     <ThingCard
                         color="#3551F3"
@@ -37,6 +43,12 @@ export function Things() {
                         href="https://turso.tech/"
                         icon="/images/things/turso.svg"
                         title="Turso"
+                    />
+                    <ThingCard
+                        color="#1A1A1A"
+                        href="https://planetscale.com/"
+                        icon="/images/things/planetscale.svg"
+                        title="PlanetScale"
                     />
                     <ThingCard
                         color="#000000"
@@ -115,12 +127,6 @@ export function Things() {
             <div className="flex flex-col gap-5">
                 <h3 className="border-muted border-b pb-3 font-bold text-lg">Services</h3>
                 <div className="grid grid-cols-2 gap-2 sm:grid-cols-3 sm:gap-4 md:grid-cols-4 xl:grid-cols-5">
-                    <ThingCard
-                        color="#0073AA"
-                        href="https://wordpress.org/"
-                        icon="/images/things/wordpress.svg"
-                        title="WordPress"
-                    />
                     <ThingCard
                         color="#22BC66"
                         href="https://healthchecks.io/"

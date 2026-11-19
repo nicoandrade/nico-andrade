@@ -7,6 +7,13 @@ export function MainProjects() {
             <SectionTitle title="Projects" />
             <div className="grid grid-cols-2 gap-8 md:grid-cols-3 md:gap-10 lg:gap-16">
                 <ProjectCard
+                    background="#000000"
+                    description="A fast, private .env editor for macOS."
+                    href="https://dotvar.nicoandrade.com/"
+                    icon="/images/projects/dotvar.svg"
+                    title="Dotvar"
+                />
+                <ProjectCard
                     background="#0069A8"
                     description="Build apps with your AI coding agent. Skip the repetitive setup."
                     href="https://dinvolt.com"
