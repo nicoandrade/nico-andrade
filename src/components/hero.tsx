@@ -1,5 +1,5 @@
+import Image from "next/image";
 import Link from "next/link";
-import profileimage from "@/assets/images/profile.jpg";
 import { Logo } from "@/components/logo";
 import { SocialIcons } from "@/components/social-icons";
 import { Tagline } from "@/components/tagline";
@@ -9,13 +9,19 @@ export function Hero() {
     return (
         <div className="flex flex-col gap-8">
             <Link className="group relative size-24 sm:size-30" href="/">
-                <div
-                    className="mask-contain mask-[url(/hexagon.svg)] mask-center mask-no-repeat relative size-full overflow-hidden bg-center bg-cover bg-no-repeat"
-                    style={{
-                        backgroundImage: `url(${profileimage.src})`,
-                    }}
+                <Image
+                    alt={siteConfig.name}
+                    className="mask-contain mask-[url(/hexagon.svg)] mask-center mask-no-repeat size-full object-cover"
+                    height={400}
+                    loading="eager"
+                    src={siteConfig.portrait}
+                    unoptimized
+                    width={400}
                 />
-                <Logo className="absolute top-1/2 left-1/2 size-full -translate-x-1/2 -translate-y-1/2 scale-105 text-background opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
+                <Logo
+                    aria-hidden="true"
+                    className="absolute top-1/2 left-1/2 size-full -translate-x-1/2 -translate-y-1/2 scale-105 text-background opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                />
                 <svg
                     aria-hidden="true"
                     className="absolute top-1/2 left-1/2 size-full -translate-x-1/2 -translate-y-1/2 scale-120 text-muted transition-colors duration-300 group-hover:text-primary"

@@ -11,7 +11,7 @@ const catamaran = Catamaran({
 });
 
 export const metadata: Metadata = {
-    description: siteConfig.shortDescription,
+    description: siteConfig.description,
     icons: {
         icon: [
             {
@@ -33,8 +33,8 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: "summary_large_image",
-        creator: siteConfig.links.x,
-        site: siteConfig.links.x,
+        creator: "@nicoandrade",
+        site: "@nicoandrade",
     },
 };
 

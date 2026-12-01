@@ -11,19 +11,20 @@ export function OldProjectCard({
     title: string;
     color?: string;
     icon: string;
-    href: string;
+    href?: string;
     className?: string;
 }) {
+    const Element = href ? "a" : "div";
+
     return (
-        <a
+        <Element
             className={cn(
-                "group flex items-center gap-3 rounded-xl bg-background p-1 transition-all hover:bg-(--bg-color)",
+                "flex items-center gap-3 rounded-xl bg-background p-1",
+                href && "group transition-all hover:bg-(--bg-color)",
                 className
             )}
-            href={href}
-            rel="noreferrer"
+            {...(href && { href, rel: "noreferrer", target: "_blank" })}
             style={{ "--bg-color": color } as React.CSSProperties}
-            target="_blank"
         >
             <span className="inline-flex size-8 shrink-0 items-center justify-center rounded-lg bg-(--bg-color) md:size-10">
                 <span className="relative size-4 md:size-5">
@@ -34,6 +35,6 @@ export function OldProjectCard({
             <h4 className="truncate font-bold text-primary text-sm group-hover:text-white md:text-base lg:text-lg">
                 {title}
             </h4>
-        </a>
+        </Element>
     );
 }

@@ -1,6 +1,6 @@
 export const siteConfig = {
     description:
-        "Driven by curiosity, I work across design and development to create modern, thoughtful interactive experiences.",
+        "I design and build software for the web and Mac. I created Dotvar, a private .env editor, and Resim, an image optimizer for macOS.",
     // biome-ignore assist/source/useSortedKeys: Social icons follow this display order.
     links: {
         x: "https://x.com/nicoandrade",
@@ -11,7 +11,7 @@ export const siteConfig = {
         email: "mailto:hi@nicoandrade.com",
     },
     name: "Nico Andrade",
+    portrait: "/nico-andrade.jpg",
     repository: "https://github.com/nicoandrade/nico-andrade",
-    shortDescription: "Design + Code",
     url: "https://nicoandrade.com",
 };
